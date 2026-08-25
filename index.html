@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLI Trainer — Packet Tracer Labo's</title>
+<link rel="stylesheet" href="./css/styles.css">
+<style></style>
+</head>
+<body>
+<div class="app">
+  <div class="sidebar">
+    <div>
+      <div class="brand"><span class="dot"></span>CLI TRAINER</div>
+      <div class="brand-sub">Packet Tracer — IOS-commando's</div>
+    </div>
+    <div class="lablist" id="labList"></div>
+    <div class="legend">
+      <b>Hoe werkt het?</b><br>
+      Typ voor elke stap de <b>modus</b> waarin je moet zijn (bv. "privileged", "global config", "interface config", "line config") en het <b>commando</b> zelf. Gebruik alleen afkortingen die op het examen werken.
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div>
+        <h1 id="labTitle">—</h1>
+        <div class="sub" id="labSub">—</div>
+      </div>
+      <div class="scoreboard">
+        <div>Correct<span class="val" id="scCorrect">0</span></div>
+        <div>Met hulp<span class="val" id="scHelp">0</span></div>
+        <div>Totaal<span class="val" id="scTotal">0</span></div>
+      </div>
+    </div>
+
+    <div class="topo" id="topo"></div>
+
+    <div class="terminal">
+      <div class="term-head">
+        <div class="tdot t1"></div><div class="tdot t2"></div><div class="tdot t3"></div>
+        <div class="title" id="termTitle">Packet Tracer — CLI</div>
+      </div>
+      <div class="term-body" id="termBody"></div>
+    </div>
+
+    <div class="task" id="taskCard"></div>
+  </div>
+</div>
+
+<script src="./js/script.js">
+
+</script>
+</body>
+</html>
